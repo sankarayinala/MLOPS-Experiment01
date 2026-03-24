@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.24
+google-cloud-storage
+scikit-learn
+matplotlib
+pyyaml
+imbalanced-learn
+lightgbm
+mlflow
